@@ -3195,12 +3195,146 @@
         ]
     },
     "rapidash": {
-        "level": 99,
+        "level": 100,
         "sets": [
-            {
-                "role": "Bulky Attacker",
-                "movepool": ["flareblitz", "hypnosis", "megahorn", "morningsun", "willowisp"],
+			{
+                "role": "Fast Attacker",
+                "movepool": ["flareblitz", "wildcharge", "hiddenpowerice", "morningsun"],
                 "abilities": ["Flash Fire"],
+				"evs": [0, 252, 0, 40, 0, 216],
+				"ivs": [31, 30, 30, 31, 31, 31],
+				"item": "Expert Belt",
+				"nature": "Naive",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Fast Attacker",
+                "movepool": ["flareblitz", "wildcharge", "hiddenpowerice", "willowisp"],
+                "abilities": ["Flash Fire"],
+				"evs": [0, 252, 0, 40, 0, 216],
+				"ivs": [31, 30, 30, 31, 31, 31],
+				"item": "Expert Belt",
+				"nature": "Naive",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Fast Attacker",
+                "movepool": ["flareblitz", "wildcharge", "hiddenpowerice", "drillrun"],
+                "abilities": ["Flash Fire"],
+				"evs": [0, 252, 0, 40, 0, 216],
+				"ivs": [31, 30, 30, 31, 31, 31],
+				"item": "Expert Belt",
+				"nature": "Naive",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Fast Attacker",
+                "movepool": ["flareblitz", "wildcharge", "hiddenpowerice", "megahorn"],
+                "abilities": ["Flash Fire"],
+				"evs": [0, 252, 0, 40, 0, 216],
+				"ivs": [31, 30, 30, 31, 31, 31],
+				"item": "Expert Belt",
+				"nature": "Naive",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Fast Attacker",
+                "movepool": ["flareblitz", "wildcharge", "hiddenpowerice", "irontail"],
+                "abilities": ["Flash Fire"],
+				"evs": [0, 252, 0, 40, 0, 216],
+				"ivs": [31, 30, 30, 31, 31, 31],
+				"item": "Expert Belt",
+				"nature": "Naive",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Fast Attacker",
+                "movepool": ["flareblitz", "wildcharge", "hiddenpowerice", "morningsun"],
+                "abilities": ["Flash Fire"],
+				"evs": [0, 236, 0, 56, 0, 216],
+				"ivs": [31, 30, 30, 31, 31, 31],
+				"item": "Expert Belt",
+				"nature": "Naive",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Fast Attacker",
+                "movepool": ["flareblitz", "wildcharge", "hiddenpowerice", "willowisp"],
+                "abilities": ["Flash Fire"],
+				"evs": [0, 236, 0, 56, 0, 216],
+				"ivs": [31, 30, 30, 31, 31, 31],
+				"item": "Expert Belt",
+				"nature": "Naive",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Fast Attacker",
+                "movepool": ["flareblitz", "wildcharge", "hiddenpowerice", "solarbeam"],
+                "abilities": ["Flash Fire"],
+				"evs": [0, 236, 0, 56, 0, 216],
+				"ivs": [31, 30, 30, 31, 31, 31],
+				"item": "Expert Belt",
+				"nature": "Naive",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Fast Attacker",
+                "movepool": ["flareblitz", "wildcharge", "hiddenpowergrass", "willowisp"],
+                "abilities": ["Flash Fire"],
+				"evs": [0, 236, 0, 56, 0, 216],
+				"ivs": [31, 30, 31, 30, 31, 31],
+				"item": "Expert Belt",
+				"nature": "Naive",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Fast Attacker",
+                "movepool": ["flareblitz", "wildcharge", "hiddenpowerice", "overheat"],
+                "abilities": ["Flash Fire"],
+				"evs": [0, 236, 0, 56, 0, 216],
+				"ivs": [31, 30, 30, 31, 31, 31],
+				"item": "Expert Belt",
+				"nature": "Naive",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Fast Support",
+                "movepool": ["firespin", "willowisp", "charm", "morningsun"],
+                "abilities": ["Flash Fire"],
+				"evs": [188, 0, 184, 0, 0, 136],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Timid",
+				"inclination": "Support"
+            },
+			{
+                "role": "Fast Support",
+                "movepool": ["substitute", "batonpass", "flareblitz", "morningsun"],
+                "abilities": ["Flash Fire"],
+				"evs": [4, 252, 0, 0, 0, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Air Balloon",
+				"nature": "Jolly",
+				"inclination": "Support"
+            },
+			{
+                "role": "Fast Support",
+                "movepool": ["flareblitz", "endure", "agility", "batonpass"],
+                "abilities": ["Flash Fire"],
+				"evs": [4, 252, 0, 0, 0, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Liechi Berry",
+				"nature": "Jolly",
+				"inclination": "Support"
+            },
+			{
+                "role": "Fast Attacker",
+                "movepool": ["flareblitz", "wildcharge", "megahorn", "drillrun"],
+                "abilities": ["Flash Fire"],
+				"evs": [0, 252, 4, 0, 0, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Jolly",
 				"inclination": "Physical"
             }
         ]
