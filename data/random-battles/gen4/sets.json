@@ -2419,24 +2419,286 @@
         ]
     },
     "poliwrath": {
-        "level": 99,
+        "level": 100,
         "sets": [
             {
                 "role": "Bulky Setup",
-                "movepool": ["brickbreak", "bulkup", "icepunch", "waterfall"],
-                "abilities": ["Water Absorb"],
+                "movepool": ["chumrush", "lowsweep", "substitute", "bulkup"],
+                "abilities": ["Technician"],
+                "evs": [252, 0, 4, 0, 0, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Jolly",
 				"inclination": "Physical"
             },
-            {
-                "role": "Fast Support",
-                "movepool": ["encore", "focuspunch", "icepunch", "substitute", "waterfall"],
-                "abilities": ["Water Absorb"],
+			{
+                "role": "Bulky Setup",
+                "movepool": ["chumrush", "rocksmash", "substitute", "bulkup"],
+                "abilities": ["Technician"],
+                "evs": [252, 0, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Jolly",
 				"inclination": "Physical"
             },
-            {
-                "role": "Bulky Support",
-                "movepool": ["bulkup", "rest", "sleeptalk", "toxic", "waterfall"],
-                "abilities": ["Water Absorb"],
+			{
+                "role": "Wallbreaker",
+                "movepool": ["chumrush", "rocksmash", "rocktomb", "encore"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Three-Four-Five Dice",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Wallbreaker",
+                "movepool": ["chumrush", "lowsweep", "rocktomb", "encore"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Three-Four-Five Dice",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Wallbreaker",
+                "movepool": ["chumrush", "machpunch", "rocktomb", "encore"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Three-Four-Five Dice",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["chumrush", "bulkup", "sleeptalk", "rest"],
+                "abilities": ["Technician"],
+                "evs": [252, 4, 0, 0, 0, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["chumrush", "bulkup", "sleeptalk", "rest"],
+                "abilities": ["Technician"],
+                "evs": [252, 0, 144, 0, 0, 112],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Priority Attacker",
+                "movepool": ["aquajet", "chumrush", "machpunch", "rocktomb"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Priority Attacker",
+                "movepool": ["aquajet", "chumrush", "lowsweep", "rocktomb"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Priority Attacker",
+                "movepool": ["aquajet", "chumrush", "rocksmash", "rocktomb"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Priority Attacker",
+                "movepool": ["iciclecrash", "chumrush", "machpunch", "rocktomb"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Priority Attacker",
+                "movepool": ["earthquake", "iciclecrash", "machpunch", "aquajet"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Berry Sweeper",
+                "movepool": ["aquajet", "machpunch", "rocktomb", "endure"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Liechi Berry",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Berry Sweeper",
+                "movepool": ["chumrush", "rocksmash", "bulkup", "endure"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Salac Berry",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Wallbreaker",
+                "movepool": ["aquajet", "rocksmash", "bulkup", "encore"],
+                "abilities": ["Technician"],
+                "evs": [252, 0, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Wallbreaker",
+                "movepool": ["chumrush", "rocksmash", "bulkup", "encore"],
+                "abilities": ["Technician"],
+                "evs": [252, 0, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Fast Attacker",
+                "movepool": ["chumrush", "machpunch", "endeavor", "substitute"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Shell Bell",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Fast Attacker",
+                "movepool": ["chumrush", "lowsweep", "endeavor", "substitute"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Shell Bell",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["chumrush", "lowsweep", "bulkup", "rest"],
+                "abilities": ["Technician"],
+                "evs": [192, 0, 0, 0, 64, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Chesto Berry",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Priority Attacker",
+                "movepool": ["aquajet", "rocksmash", "iciclecrash", "bulkup"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Life Orb",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Priority Attacker",
+                "movepool": ["aquajet", "rocksmash", "rocktomb", "bulkup"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Life Orb",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Priority Attacker",
+                "movepool": ["chumrush", "iciclecrash", "machpunch", "payback"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Priority Attacker",
+                "movepool": ["chumrush", "aquajet", "rocksmash", "payback"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Wallbreaker",
+                "movepool": ["chumrush", "iciclecrash", "rocksmash", "payback"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Wallbreaker",
+                "movepool": ["chumrush", "iciclecrash", "lowsweep", "payback"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Priority Attacker",
+                "movepool": ["aquajet", "rocksmash", "payback", "bulkup"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Life Orb",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Priority Attacker",
+                "movepool": ["aquajet", "lowsweep", "iciclecrash", "bulkup"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Life Orb",
+				"nature": "Jolly",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Fling Setup",
+                "movepool": ["chumrush", "rocksmash", "fling", "bulkup"],
+                "abilities": ["Technician"],
+                "evs": [0, 252, 0, 0, 4, 252],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Power Anklet",
+				"nature": "Jolly",
 				"inclination": "Physical"
             }
         ]
@@ -4730,19 +4992,317 @@
         ]
     },
     "weezing": {
-        "level": 99,
+        "level": 100,
         "sets": [
             {
-                "role": "Bulky Support",
-                "movepool": ["explosion", "fireblast", "haze", "painsplit", "sludgebomb", "willowisp"],
+                "role": "Defog",
+                "movepool": ["sludgebomb", "flamethrower", "defog", "willowisp"],
                 "abilities": ["Levitate", "Neutralizing Gas"],
-				"inclination": "Special"
+				"evs": [248, 0, 0, 12, 248, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Calm",
+				"inclination": "Support"
             },
             {
-                "role": "Bulky Attacker",
-                "movepool": ["fireblast", "rest", "sleeptalk", "sludgebomb"],
+                "role": "Defog",
+                "movepool": ["sludgebomb", "shadowball", "defog", "willowisp"],
                 "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 0, 12, 248, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Calm",
+				"inclination": "Support"
+            },
+			{
+                "role": "Defog",
+                "movepool": ["sludgebomb", "painsplit", "defog", "willowisp"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 0, 12, 248, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Calm",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "willowisp", "stockpile", "swallow"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 252, 0, 8, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "willowisp", "painsplit", "haze"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 252, 0, 8, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "willowisp", "substitute", "torment"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 252, 0, 8, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "willowisp", "painsplit", "taunt"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 252, 0, 8, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Hazards Tank",
+                "movepool": ["sludgebomb", "willowisp", "painsplit", "toxicspikes"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 252, 0, 8, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "willowisp", "stockpile", "swallow"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 216, 0, 0, 44],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Defog",
+                "movepool": ["sludgebomb", "willowisp", "painsplit", "defog"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 248, 12, 0, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Defog",
+                "movepool": ["sludgebomb", "toxicspikes", "painsplit", "defog"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 248, 12, 0, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Defog",
+                "movepool": ["sludgebomb", "willowisp", "protect", "defog"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 248, 12, 0, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Defog",
+                "movepool": ["sludgebomb", "stockpile", "swallow", "defog"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 248, 12, 0, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "willowisp", "shadowball", "stockpile"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 248, 12, 0, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "willowisp", "shadowball", "stockpile"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 216, 0, 0, 44],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "swallow", "shadowball", "stockpile"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 216, 0, 0, 44],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "swallow", "shadowball", "stockpile"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 248, 12, 0, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Offensive Tank",
+                "movepool": ["sludgebomb", "shadowball", "hiddenpowerice", "toxicspikes"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [200, 0, 40, 224, 0, 44],
+				"ivs": [31, 2, 30, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Modest",
 				"inclination": "Special"
+            },
+			{
+                "role": "Offensive Tank",
+                "movepool": ["sludgebomb", "shadowball", "hiddenpowerice", "toxic"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [200, 0, 40, 224, 0, 44],
+				"ivs": [31, 2, 30, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Modest",
+				"inclination": "Special"
+            },
+			{
+                "role": "Offensive Tank",
+                "movepool": ["sludgebomb", "shadowball", "hiddenpowerice", "willowisp"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [200, 0, 40, 224, 0, 44],
+				"ivs": [31, 2, 30, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Modest",
+				"inclination": "Special"
+            },
+			{
+                "role": "Offensive Tank",
+                "movepool": ["sludgebomb", "flamethrower", "hiddenpowerice", "toxicspikes"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [200, 0, 40, 208, 0, 60],
+				"ivs": [31, 2, 30, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Modest",
+				"inclination": "Special"
+            },
+			{
+                "role": "Offensive Tank",
+                "movepool": ["sludgebomb", "flamethrower", "hiddenpowerice", "toxic"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [200, 0, 40, 208, 0, 60],
+				"ivs": [31, 2, 30, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Modest",
+				"inclination": "Special"
+            },
+			{
+                "role": "Offensive Tank",
+                "movepool": ["sludgebomb", "flamethrower", "hiddenpowerice", "willowisp"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [200, 0, 40, 208, 0, 60],
+				"ivs": [31, 2, 30, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Modest",
+				"inclination": "Special"
+            },
+			{
+                "role": "Offensive Tank",
+                "movepool": ["sludgebomb", "shadowball", "hiddenpowergrass", "toxicspikes"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [200, 0, 40, 224, 0, 44],
+				"ivs": [31, 2, 31, 30, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Modest",
+				"inclination": "Special"
+            },
+			{
+                "role": "Offensive Tank",
+                "movepool": ["sludgebomb", "shadowball", "hiddenpowergrass", "toxic"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [200, 0, 40, 224, 0, 44],
+				"ivs": [31, 2, 31, 30, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Modest",
+				"inclination": "Special"
+            },
+			{
+                "role": "Offensive Tank",
+                "movepool": ["sludgebomb", "shadowball", "hiddenpowergrass", "willowisp"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [200, 0, 40, 224, 0, 44],
+				"ivs": [31, 2, 31, 30, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Modest",
+				"inclination": "Special"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "shadowball", "hiddenpowerice", "toxicspikes"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 192, 24, 0, 44],
+				"ivs": [31, 2, 30, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "flamethrower", "hiddenpowerice", "willowisp"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 192, 8, 0, 60],
+				"ivs": [31, 2, 30, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "heatwave", "hiddenpowerice", "willowisp"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 192, 68, 0, 0],
+				"ivs": [31, 2, 30, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "shadowball", "hiddenpowerice", "toxicspikes"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 192, 68, 0, 0],
+				"ivs": [31, 2, 30, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["sludgebomb", "flamethrower", "hiddenpowerice", "willowisp"],
+                "abilities": ["Levitate", "Neutralizing Gas"],
+				"evs": [248, 0, 192, 68, 0, 0],
+				"ivs": [31, 2, 30, 31, 31, 31],
+				"item": "Black Sludge",
+				"nature": "Bold",
+				"inclination": "Support"
             }
         ]
     },
@@ -20635,19 +21195,286 @@
         ]
     },
     "lickilicky": {
-        "level": 99,
+        "level": 100,
         "sets": [
             {
-                "role": "Bulky Support",
-                "movepool": ["bodyslam", "healbell", "protect", "toxic", "wish"],
+                "role": "Bulky Setup",
+                "movepool": ["bodyslam", "knockoff", "curse", "substitute"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 0, 56, 0, 204, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["bodyslam", "knockoff", "earthquake", "curse"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 0, 56, 0, 204, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["bodyslam", "knockoff", "protect", "curse"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 8, 0, 0, 252, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["bodyslam", "knockoff", "icepunch", "curse"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 8, 0, 0, 252, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["bodyslam", "icepunch", "earthquake", "curse"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 8, 0, 0, 252, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["bodyslam", "knockoff", "thunderpunch", "curse"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 8, 0, 0, 252, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["bodyslam", "knockoff", "firepunch", "curse"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 8, 0, 0, 252, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["bodyslam", "knockoff", "hammerpunch", "curse"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 8, 0, 0, 252, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["bodyslam", "knockoff", "powerwhip", "curse"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 8, 0, 0, 252, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Attacker",
+                "movepool": ["return", "knockoff", "earthquake", "explosion"],
                 "abilities": ["Aftermath"],
+                "evs": [248, 252, 8, 0, 0, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Adamant",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Attacker",
+                "movepool": ["return", "knockoff", "icepunch", "explosion"],
+                "abilities": ["Aftermath"],
+                "evs": [248, 252, 8, 0, 0, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Adamant",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Attacker",
+                "movepool": ["return", "knockoff", "thunderpunch", "explosion"],
+                "abilities": ["Aftermath"],
+                "evs": [248, 252, 8, 0, 0, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Adamant",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Attacker",
+                "movepool": ["return", "knockoff", "firepunch", "explosion"],
+                "abilities": ["Aftermath"],
+                "evs": [248, 252, 8, 0, 0, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Adamant",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Attacker",
+                "movepool": ["return", "knockoff", "hammerarm", "explosion"],
+                "abilities": ["Aftermath"],
+                "evs": [248, 252, 8, 0, 0, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Adamant",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Attacker",
+                "movepool": ["return", "earthquake", "icepunch", "explosion"],
+                "abilities": ["Aftermath"],
+                "evs": [248, 252, 8, 0, 0, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Adamant",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Attacker",
+                "movepool": ["return", "knockoff", "powerwhip", "explosion"],
+                "abilities": ["Aftermath"],
+                "evs": [248, 252, 8, 0, 0, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Choice Band",
+				"nature": "Adamant",
+				"inclination": "Physical"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["bodyslam", "knockoff", "wish", "protect"],
+                "abilities": ["Thick Fat"],
+                "evs": [252, 32, 224, 0, 0, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Impish",
 				"inclination": "Support"
             },
-            {
-                "role": "Bulky Setup",
-                "movepool": ["bodyslam", "earthquake", "explosion", "powerwhip", "return", "swordsdance"],
-                "abilities": ["Aftermath"],
-                "preferredTypes": ["Ground"],
+			{
+                "role": "Bulky Support",
+                "movepool": ["bodyslam", "knockoff", "wish", "protect"],
+                "abilities": ["Thick Fat"],
+                "evs": [252, 32, 52, 0, 172, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["bodyslam", "knockoff", "wish", "protect"],
+                "abilities": ["Thick Fat"],
+                "evs": [252, 8, 52, 0, 196, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["bodyslam", "healbell", "wish", "protect"],
+                "abilities": ["Thick Fat"],
+                "evs": [252, 32, 224, 0, 0, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Impish",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["bodyslam", "healbell", "wish", "protect"],
+                "abilities": ["Thick Fat"],
+                "evs": [252, 8, 52, 0, 196, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["bodyslam", "knockoff", "healbell", "rest"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 8, 52, 0, 200, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["bodyslam", "knockoff", "healbell", "rest"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 32, 228, 0, 0, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Impish",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["bodyslam", "dragontail", "healbell", "rest"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 32, 228, 0, 0, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Impish",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["knockoff", "dragontail", "healbell", "rest"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 32, 228, 0, 0, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Impish",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["bodyslam", "dragontail", "healbell", "rest"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 32, 52, 0, 176, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["knockoff", "dragontail", "healbell", "rest"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 32, 52, 0, 176, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Attacker",
+                "movepool": ["return", "knockoff", "earthquake", "rest"],
+                "abilities": ["Thick Fat"],
+                "evs": [248, 0, 52, 0, 208, 0],
+				"ivs": [31, 31, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Careful",
 				"inclination": "Physical"
             }
         ]
