@@ -23136,19 +23136,236 @@
         ]
     },
     "rotomheat": {
-        "level": 99,
+        "level": 100,
         "sets": [
             {
-                "role": "Bulky Attacker",
-                "movepool": ["overheat", "painsplit", "shadowball", "thunderbolt", "trick", "willowisp"],
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "chillingspell", "overheat", "willowisp"],
                 "abilities": ["Levitate"],
-                "preferredTypes": ["Fire"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Timid",
 				"inclination": "Special"
             },
-            {
-                "role": "Bulky Support",
-                "movepool": ["rest", "shadowball", "sleeptalk", "thunderbolt"],
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "chillingspell", "overheat", "willowisp"],
                 "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Shell Bell",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "chillingspell", "overheat", "discharge"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Shell Bell",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "chillingspell", "overheat", "willowisp"],
+                "abilities": ["Levitate"],
+				"evs": [224, 0, 32, 0, 0, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Bulky Pivot",
+                "movepool": ["voltswitch", "chillingspell", "overheat", "willowisp"],
+                "abilities": ["Levitate"],
+				"evs": [252, 0, 32, 8, 0, 216],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Bulky Pivot",
+                "movepool": ["voltswitch", "overheat", "painsplit", "willowisp"],
+                "abilities": ["Levitate"],
+				"evs": [252, 0, 32, 8, 0, 216],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Bulky Pivot",
+                "movepool": ["voltswitch", "lightscreen", "overheat", "willowisp"],
+                "abilities": ["Levitate"],
+				"evs": [252, 0, 32, 8, 0, 216],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "chillingspell", "overheat", "trick"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Choice Scarf",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "hiddenpowergrass", "overheat", "trick"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 2, 31, 30, 31, 31],
+				"item": "Choice Scarf",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "shadowball", "overheat", "trick"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Choice Scarf",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "willowisp", "overheat", "trick"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Choice Scarf",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "chillingspell", "overheat", "trick"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Choice Specs",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "shadowball", "overheat", "trick"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Choice Specs",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "hiddenpowergrass", "overheat", "trick"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 2, 31, 30, 31, 31],
+				"item": "Choice Specs",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Setup Sweeper",
+                "movepool": ["discharge", "chillingspell", "overheat", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Expert Belt",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Setup Sweeper",
+                "movepool": ["discharge", "hex", "overheat", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Expert Belt",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Setup Sweeper",
+                "movepool": ["discharge", "chillingspell", "overheat", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Magnet",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Setup Sweeper",
+                "movepool": ["thunderbolt", "hiddenpowergrass", "overheat", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 2, 31, 30, 31, 31],
+				"item": "Expert Belt",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["discharge", "chillingspell", "overheat", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [252, 0, 32, 8, 0, 216],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["discharge", "hex", "overheat", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [252, 0, 32, 8, 0, 216],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["thunderbolt", "painsplit", "overheat", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [252, 0, 32, 8, 0, 216],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Screens Setter",
+                "movepool": ["voltswitch", "willowisp", "lightscreen", "reflect"],
+                "abilities": ["Levitate"],
+				"evs": [252, 0, 40, 0, 0, 216],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Light Clay",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Screens Setter",
+                "movepool": ["voltswitch", "painsplit", "lightscreen", "reflect"],
+                "abilities": ["Levitate"],
+				"evs": [252, 0, 40, 0, 0, 216],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Light Clay",
+				"nature": "Timid",
 				"inclination": "Special"
             }
         ]
