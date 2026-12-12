@@ -23371,37 +23371,261 @@
         ]
     },
     "rotomwash": {
-        "level": 99,
+        "level": 100,
         "sets": [
             {
-                "role": "Bulky Attacker",
-                "movepool": ["hydropump", "painsplit", "shadowball", "thunderbolt", "trick", "willowisp"],
+                "role": "Bulky Pivot",
+                "movepool": ["voltswitch", "hydropump", "painsplit", "willowisp"],
                 "abilities": ["Levitate"],
-                "preferredTypes": ["Water"],
+				"evs": [248, 0, 148, 4, 4, 104],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Bold",
 				"inclination": "Special"
             },
-            {
-                "role": "Bulky Support",
-                "movepool": ["rest", "shadowball", "sleeptalk", "thunderbolt"],
+			{
+                "role": "Bulky Pivot",
+                "movepool": ["voltswitch", "hydropump", "painsplit", "willowisp"],
                 "abilities": ["Levitate"],
+				"evs": [248, 0, 252, 0, 8, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Bold",
+				"inclination": "Special"
+            },
+			{
+                "role": "Bulky Pivot",
+                "movepool": ["voltswitch", "hydropump", "painsplit", "willowisp"],
+                "abilities": ["Levitate"],
+				"evs": [248, 0, 8, 0, 148, 104],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Bold",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "hydropump", "chillingspell", "trick"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 4, 252, 0, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Choice Scarf",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "hydropump", "willowisp", "trick"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 4, 252, 0, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Choice Scarf",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["voltswitch", "hydropump", "lightscreen", "willowisp"],
+                "abilities": ["Levitate"],
+				"evs": [248, 0, 148, 0, 8, 104],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["voltswitch", "hydropump", "lightscreen", "willowisp"],
+                "abilities": ["Levitate"],
+				"evs": [248, 0, 8, 0, 148, 104],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["voltswitch", "hydropump", "reflect", "thunderwave"],
+                "abilities": ["Levitate"],
+				"evs": [248, 0, 148, 0, 8, 104],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Support",
+                "movepool": ["voltswitch", "hydropump", "reflect", "thunderwave"],
+                "abilities": ["Levitate"],
+				"evs": [248, 0, 8, 0, 148, 104],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Bold",
+				"inclination": "Support"
+            },
+			{
+                "role": "Bulky Attacker",
+                "movepool": ["discharge", "hydropump", "chillingspell", "painsplit"],
+                "abilities": ["Levitate"],
+				"evs": [248, 0, 148, 96, 16, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Bold",
+				"inclination": "Special"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["discharge", "hydropump", "chillingspell", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [248, 0, 148, 8, 0, 104],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Bold",
+				"inclination": "Special"
+            },
+			{
+                "role": "Bulky Attacker",
+                "movepool": ["discharge", "hydropump", "chillingspell", "willowisp"],
+                "abilities": ["Levitate"],
+				"evs": [248, 0, 148, 96, 16, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Bold",
 				"inclination": "Special"
             }
         ]
     },
     "rotomfrost": {
-        "level": 99,
+        "level": 100,
         "sets": [
             {
-                "role": "Bulky Attacker",
-                "movepool": ["blizzard", "painsplit", "shadowball", "thunderbolt", "trick", "willowisp"],
+                "role": "Bulky Pivot",
+                "movepool": ["voltswitch", "chillingspell", "willowisp", "painsplit"],
                 "abilities": ["Levitate"],
-                "preferredTypes": ["Ice"],
+				"evs": [252, 0, 244, 4, 8, 0],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Bold",
 				"inclination": "Special"
             },
-            {
-                "role": "Bulky Support",
-                "movepool": ["rest", "shadowball", "sleeptalk", "thunderbolt"],
+			{
+                "role": "Bulky Pivot",
+                "movepool": ["voltswitch", "chillingspell", "willowisp", "painsplit"],
                 "abilities": ["Levitate"],
+				"evs": [252, 0, 148, 0, 4, 104],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Bold",
+				"inclination": "Special"
+            },
+			{
+                "role": "Bulky Pivot",
+                "movepool": ["voltswitch", "chillingspell", "willowisp", "painsplit"],
+                "abilities": ["Levitate"],
+				"evs": [252, 0, 48, 0, 0, 208],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Bulky Setup",
+                "movepool": ["thunderbolt", "blizzard", "nastyplot", "painsplit"],
+                "abilities": ["Levitate"],
+				"evs": [252, 0, 0, 4, 0, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "blizzard", "thunderbolt", "trick"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Choice Scarf",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Support",
+                "movepool": ["voltswitch", "chillingspell", "willowisp", "lightscreen"],
+                "abilities": ["Levitate"],
+				"evs": [252, 0, 148, 0, 4, 104],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Bold",
+				"inclination": "Special"
+            },
+			{
+                "role": "Setup Sweeper",
+                "movepool": ["thunderbolt", "blizzard", "hiddenpowerground", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 4, 252, 0, 252],
+				"ivs": [31, 3, 31, 30, 30, 31],
+				"item": "Sitrus Berry",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Setup Sweeper",
+                "movepool": ["thunderbolt", "blizzard", "hiddenpowerground", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 4, 252, 0, 252],
+				"ivs": [31, 3, 31, 30, 30, 31],
+				"item": "Magnet",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Setup Sweeper",
+                "movepool": ["discharge", "chillingspell", "thunderwave", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 4, 252, 0, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Magnet",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Setup Sweeper",
+                "movepool": ["thunder", "blizzard", "painsplit", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 4, 252, 0, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Wide Lens",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Berry Sweeper",
+                "movepool": ["thunderbolt", "blizzard", "endure", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 4, 252, 0, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Salac Berry",
+				"nature": "Modest",
+				"inclination": "Special"
+            },
+			{
+                "role": "Berry Sweeper",
+                "movepool": ["thunderbolt", "blizzard", "endure", "nastyplot"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 4, 252, 0, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Salac Berry",
+				"nature": "Timid",
+				"inclination": "Special"
+            },
+			{
+                "role": "Fast Pivot",
+                "movepool": ["voltswitch", "chillingspell", "willowisp", "thunder"],
+                "abilities": ["Levitate"],
+				"evs": [0, 0, 0, 252, 4, 252],
+				"ivs": [31, 0, 31, 31, 31, 31],
+				"item": "Leftovers",
+				"nature": "Timid",
 				"inclination": "Special"
             }
         ]
